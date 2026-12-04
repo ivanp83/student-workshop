@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "source": "Complete local main store build",
+  "accountData": "Synthetic fixtures only",
+  "captures": {
+    "desktop": {
+      "file": "desktop-full.jpg",
+      "rasterPixels": [
+        1424,
+        5854
+      ],
+      "viewportCssPixels": [
+        1440,
+        900
+      ],
+      "profile": "Responsive desktop",
+      "captureMethod": "Chrome Capture full size screenshot",
+      "sourcePngSha256": "897248ed5ad6e8215dd0f7caa5310f01c3047c02043858c2920383f68c094150",
+      "resized": false,
+      "review": "visually reviewed: full page, images loaded, footer visible, no capture overlays",
+      "note": "16 CSS px occupied by browser scrollbar; captured document width 1424 px."
+    },
+    "mobile": {
+      "file": "mobile-full.jpg",
+      "rasterPixels": [
+        1179,
+        14628
+      ],
+      "viewportCssPixels": [
+        393,
+        852
+      ],
+      "profile": "iPhone 16",
+      "captureMethod": "Chrome Capture full size screenshot",
+      "sourcePngSha256": "e1d826ad9cd4b2f87dab6e784a92907f8bcc9c7855c82f24a3ca29efc330e485",
+      "resized": false,
+      "review": "visually reviewed: full page, images loaded, footer visible, no capture overlays",
+      "browserPreviewZoomPercent": 100,
+      "devicePixelRatio": 3
+    }
+  }
+}

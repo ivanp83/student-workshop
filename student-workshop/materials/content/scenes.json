@@ -1,0 +1,148 @@
+{
+  "hero": {
+    "background": "khvost-hero",
+    "mobileBackground": "khvost-hero-mobile",
+    "layers": [
+      {
+        "image": "glotok",
+        "productId": "glotok",
+        "model": {
+          "url": "/models/products/glotok.glb",
+          "tilt": 0.18,
+          "yaw": 0.25
+        },
+        "rotation": 12
+      },
+      {
+        "image": "nyam",
+        "productId": "nyam",
+        "model": {
+          "url": "/models/products/nyam.glb",
+          "tilt": 0.48,
+          "yaw": -0.3
+        },
+        "rotation": -24
+      }
+    ]
+  },
+  "stories": [
+    "khvost-spaniel",
+    "khvost-corgi"
+  ],
+  "social": [
+    "portrait-cockapoo",
+    "portrait-k9",
+    "portrait-bulldog",
+    "portrait-aussie",
+    "portrait-newfoundland"
+  ],
+  "postcards": [
+    {
+      "image": "khvost-hero",
+      "portrait": false
+    },
+    {
+      "image": "khvost-coast",
+      "portrait": false
+    },
+    {
+      "image": "portrait-k9",
+      "portrait": true
+    },
+    {
+      "image": "portrait-newfoundland",
+      "portrait": true
+    },
+    {
+      "image": "portrait-aussie",
+      "portrait": true
+    }
+  ],
+  "ingredients": {
+    "image": "lapy",
+    "model": "/models/products/lapy.glb",
+    "rotationSpeed": 0.18,
+    "motion": {
+      "angle": -35,
+      "responseSeconds": 0.12,
+      "scrollSpeed": 1.15,
+      "itemsPerLane": 8,
+      "laneSpeeds": [
+        0.72,
+        1.05,
+        0.86,
+        1.2,
+        0.78,
+        1.1
+      ],
+      "items": [
+        "ingredients-aloe_vera-2",
+        "glotok",
+        "pena-main",
+        "ingredients-geranium_oil-alt",
+        "nyam",
+        "ingredients-chamomile",
+        "chisto-main",
+        "ingredients-calendula",
+        "lapy",
+        "Coconut_0e2f38e1-c7fa-4a82-8c73-fe38a168c6fd",
+        "pshik-main",
+        "ingredients-apple-2"
+      ]
+    },
+    "decorations": [
+      "ingredients-aloe_vera-2",
+      "Coconut_0e2f38e1-c7fa-4a82-8c73-fe38a168c6fd",
+      "ingredients-geranium_oil-alt",
+      "ingredients-chamomile",
+      "ingredients-calendula",
+      "ingredients-apple-2"
+    ]
+  },
+  "models": {
+    "glotok": {
+      "url": "/models/products/glotok.glb",
+      "tilt": 0.18,
+      "yaw": 0.25
+    },
+    "lapy": {
+      "url": "/models/products/lapy.glb",
+      "tilt": 0.48,
+      "yaw": 0.17
+    },
+    "nyam": {
+      "url": "/models/products/nyam.glb",
+      "tilt": 0.48,
+      "yaw": -0.3
+    },
+    "disco": {
+      "url": "/models/products/pena.glb",
+      "tilt": 0.15,
+      "yaw": -0.2
+    },
+    "wipes": {
+      "url": "/models/products/chisto.glb",
+      "tilt": 0.48,
+      "yaw": -0.2
+    },
+    "balm": null,
+    "spray": {
+      "url": "/models/products/pshik.glb",
+      "tilt": 0.15,
+      "yaw": 0.2
+    },
+    "cleanser": null,
+    "puppy": null,
+    "tote": null,
+    "sweatshirt": null,
+    "pillow": null,
+    "bundle": null
+  },
+  "viewer": {
+    "background": "transparent",
+    "fieldOfView": 35,
+    "rotationSpeed": 0.2,
+    "exposure": 1.3,
+    "scale": 1
+  }
+}

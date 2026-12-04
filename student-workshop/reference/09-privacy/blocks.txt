@@ -1,0 +1,7 @@
+Условия и конфиденциальность
+/pages/privacy-policy
+
+1. title, intro и все секции pages.privacy
+2. CTA контактов
+
+На странице также обязательны все общие блоки из COMPLETENESS.json.

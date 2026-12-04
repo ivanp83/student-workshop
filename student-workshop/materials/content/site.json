@@ -1,0 +1,126 @@
+{
+  "name": "Лапы Хвост Инк.",
+  "logo": ["ЛАПЫ", "ХВОСТ", "ИНК."],
+  "locale": "ru-RU",
+  "currency": "RUB",
+  "featuredProducts": ["glotok", "lapy", "nyam", "disco", "spray", "wipes"],
+  "description": "Клуб заботы о самых любимых собаках. Уход, который нравится и людям, и хвостикам.",
+  "email": "hello@example.com",
+  "shipping": {
+    "price": 35000,
+    "freeFrom": 400000,
+    "pickupPrice": 0
+  },
+  "typography": {
+    "family": "Manrope",
+    "fallback": "Arial, sans-serif",
+    "faces": [
+      {
+        "weight": 400,
+        "file": "/fonts/manrope-0.ttf",
+        "format": "truetype"
+      },
+      {
+        "weight": 500,
+        "file": "/fonts/manrope-1.ttf",
+        "format": "truetype"
+      },
+      {
+        "weight": 600,
+        "file": "/fonts/manrope-2.ttf",
+        "format": "truetype"
+      },
+      {
+        "weight": 700,
+        "file": "/fonts/manrope-3.ttf",
+        "format": "truetype"
+      },
+      {
+        "weight": 800,
+        "file": "/fonts/manrope-4.ttf",
+        "format": "truetype"
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "label": "О нас",
+      "url": "/pages/about-us"
+    },
+    {
+      "label": "Наш подход",
+      "url": "/pages/our-approach"
+    },
+    {
+      "label": "В магазин",
+      "url": "/collections/shop-all",
+      "button": true
+    }
+  ],
+  "footerNavigation": [
+    {
+      "label": "Наш подход",
+      "url": "/pages/our-approach"
+    },
+    {
+      "label": "О нас",
+      "url": "/pages/about-us"
+    },
+    {
+      "label": "Помогаем хвостикам",
+      "url": "/pages/about-us#giving-bark"
+    },
+    {
+      "label": "Вопросы и ответы",
+      "url": "/pages/faq-and-help"
+    },
+    {
+      "label": "Доставка и возврат",
+      "url": "/pages/shipping-returns"
+    },
+    {
+      "label": "Связаться с нами",
+      "url": "/pages/contact"
+    }
+  ],
+  "categories": [
+    {
+      "id": "shop-all",
+      "label": "Всё"
+    },
+    {
+      "id": "walk",
+      "label": "На прогулку"
+    },
+    {
+      "id": "clean",
+      "label": "Очищаем"
+    },
+    {
+      "id": "protect",
+      "label": "Защищаем"
+    },
+    {
+      "id": "freshen",
+      "label": "Освежаем"
+    },
+    {
+      "id": "bundles",
+      "label": "Наборы"
+    },
+    {
+      "id": "merch",
+      "label": "Мерч"
+    }
+  ],
+  "brand": {
+    "logo": "/brand/lapy-khvost-inc.svg",
+    "description": "Неоновая вывеска: блочные буквы, пальма и розово-бирюзовые контуры.",
+    "colors": {
+      "night": "#101536",
+      "pink": "#ff42ae",
+      "cyan": "#69f5ff",
+      "white": "#fff8ff"
+    }
+  }
+}

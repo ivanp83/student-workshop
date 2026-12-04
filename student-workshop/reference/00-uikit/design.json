@@ -1,0 +1,412 @@
+{
+  "version": 3,
+  "purpose": "Визуальный контракт компонентов; это не исходный код приложения",
+  "colors": {
+    "ink": "#0d187d",
+    "pink": "#ffcff2",
+    "cyan": "#92ebff",
+    "lime": "#bcff87",
+    "yellow": "#fff891",
+    "white": "#ffffff"
+  },
+  "typography": {
+    "source": "site.typography",
+    "family": "Manrope",
+    "weights": [
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "bodyPx": 16,
+    "controlPx": 15,
+    "buttonPx": 13,
+    "buttonWeight": 800
+  },
+  "button": {
+    "heightMinPx": 48,
+    "radiusPx": 100,
+    "primary": {
+      "fill": "ink",
+      "text": "white",
+      "borderPx": 2
+    },
+    "secondary": {
+      "fill": "transparent",
+      "text": "ink",
+      "borderPx": 1,
+      "shadow": false
+    },
+    "states": [
+      "default",
+      "hover",
+      "focus-visible",
+      "pressed",
+      "disabled",
+      "loading"
+    ]
+  },
+  "icon": {
+    "assetDirectory": "/icons/",
+    "names": [
+      "cart",
+      "dog",
+      "close",
+      "menu",
+      "star",
+      "paw",
+      "check",
+      "plus",
+      "minus",
+      "heart",
+      "chevron"
+    ],
+    "viewBox": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "visiblePx": 30,
+    "touchTargetMinPx": 44,
+    "strokePx": [
+      1.5,
+      2
+    ],
+    "color": "ink"
+  },
+  "select": {
+    "heightMinPx": 50,
+    "triggerRadiusPx": 100,
+    "menuGapPx": 10,
+    "menuRadiusPx": 22,
+    "optionMinHeightPx": 46,
+    "paddingPx": 6,
+    "fill": "pink",
+    "selectedFill": "ink",
+    "selectedText": "white",
+    "activeFill": "cyan",
+    "menuMaxWidthPx": 320,
+    "states": [
+      "closed",
+      "open",
+      "selected",
+      "keyboard-active",
+      "disabled"
+    ],
+    "keys": [
+      "Enter",
+      "Space",
+      "ArrowDown",
+      "ArrowUp",
+      "Home",
+      "End",
+      "Escape",
+      "Tab"
+    ]
+  },
+  "quantity": {
+    "min": 1,
+    "max": 20,
+    "integer": true,
+    "textAlign": "center",
+    "numerals": "lining-nums tabular-nums",
+    "purchaseHeightPx": 52
+  },
+  "productThumbnail": {
+    "assetSource": "assets[product.imageSmall || product.image]",
+    "dogFit": "portrait ? contain : cover",
+    "productFit": "contain",
+    "mobileMaxWidthPx": 800,
+    "mobileWidthPercent": 44,
+    "mobileHeightPercent": 58,
+    "mobileSquareWidthPercent": 46,
+    "mobileSquareHeightPercent": 38,
+    "rightPercent": -2,
+    "bottomPercent": -4,
+    "merchFallback": "gallery[0] when image is null; render one merchandise image",
+    "dogFacesMustBeVisible": true
+  },
+  "gallery": {
+    "thumbDesktopPx": [
+      80,
+      100
+    ],
+    "thumbMobilePx": [
+      66,
+      74
+    ],
+    "mobileGapPx": 12,
+    "activeBorderPx": 1,
+    "returnLabel": "Обзор 360 градусов",
+    "returnVariant": "secondary",
+    "returnVisibleOnlyInPhotoMode": true,
+    "focusOutlinePx": 3,
+    "focusOffsetPx": 4
+  },
+  "form": {
+    "labelMinPx": 14,
+    "inputMobilePx": 16,
+    "touchTargetMinPx": 44,
+    "states": [
+      "empty",
+      "focused",
+      "filled",
+      "invalid",
+      "submitting",
+      "success",
+      "server-error"
+    ],
+    "retainValuesOnFailure": true,
+    "statusRequiresServerResponse": true
+  },
+  "dialog": {
+    "closeTargetMinPx": 44,
+    "restoreFocus": true,
+    "focusTrap": true,
+    "escapeCloses": true,
+    "scrollLock": true,
+    "closeMatchesMenuCoordinates": true
+  },
+  "widthsToCheck": [
+    1440,
+    393,
+    390,
+    360
+  ],
+  "layout": {
+    "source": "Основная сборка: style.css, account.css, editorial.css, storefront.css, scene-assets.css, responsive.css; итоговые переопределения учтены. Снимки показывают композицию, значения ниже — CSS px, не пиксели JPEG.",
+    "viewports": {
+      "desktop": [
+        1440,
+        900
+      ],
+      "mobile": [
+        393,
+        852
+      ],
+      "additionalMobileWidths": [
+        390,
+        360
+      ]
+    },
+    "breakpointsMaxPx": {
+      "mobileNavigationAndStackedProduct": 800,
+      "compactPhone": 540,
+      "stackedAddressFields": 540
+    },
+    "container": {
+      "maxWidthPx": 1920,
+      "gutter": "clamp(20px, 3vw, 64px)",
+      "phoneGutterPx": 16,
+      "phoneMaxWidthPx": 540,
+      "narrowMaxWidthPx": 900,
+      "centered": true
+    },
+    "typography": {
+      "bodyPx": 16,
+      "bodyLineHeight": 1.55,
+      "paragraphLineHeight": 1.5,
+      "headingWeight": 800,
+      "headingLineHeight": 1.08,
+      "headingLetterSpacingEm": -0.045,
+      "h1": "clamp(40px, 5.1vw, 88px)",
+      "h2": "clamp(32px, 4.2vw, 70px)",
+      "h3Px": 22,
+      "phoneCatalogTitlePx": 37,
+      "phonePrivacyTitle": "clamp(28px, 8.2vw, 38px)",
+      "phoneAccountTitle": "clamp(32px, 8.5vw, 39px)"
+    },
+    "header": {
+      "phoneMaxWidthPx": 540,
+      "phoneHeightPx": 88,
+      "mobileHeightPx": 96,
+      "safeAreaTopAdded": true,
+      "phoneContentTopGapPx": 32,
+      "phoneProductTopGapPx": 16,
+      "mobileEdgeMinPx": 16,
+      "controlPx": 44,
+      "iconPx": 30,
+      "actionGapPx": 4,
+      "phoneLogoMaxWidthPx": 176,
+      "closeSharesMenuCoordinates": true
+    },
+    "homeHero": {
+      "desktopTextWidthPercent": 43,
+      "desktopTextGapPx": 30,
+      "mobileImageHeight": "clamp(360px, 68svh, 760px)",
+      "mobileImageObjectPosition": "center",
+      "mobileTextPosition": "normal document flow below image",
+      "mobileTextPaddingTopPx": 32,
+      "mobileTextPaddingBottomPx": 96,
+      "mobileTextPaddingBottomAddsSafeArea": true,
+      "mobileTextGapPx": 22,
+      "mobileTitle": "clamp(34px, 5.5vw, 48px)",
+      "mobileTitleLineHeight": 1.04,
+      "mobileTitleMustNotFadeOnScroll": true,
+      "mobileImageSourceMediaMaxPx": 639,
+      "mobileImageAsset": "assets[scenes.hero.mobileBackground]",
+      "desktopImageAsset": "assets[scenes.hero.background]",
+      "mobileImageIntrinsicPx": [
+        1024,
+        1536
+      ],
+      "tabletImageObjectPosition": "82% center",
+      "separateMobileSource": true,
+      "bothDogFacesMustBeVisible": true
+    },
+    "productGrid": {
+      "desktopColumns": 3,
+      "mobileColumns": 2,
+      "desktopGap": "70px 3vw",
+      "mobileGap": "50px 5vw",
+      "phoneGap": "42px 18px",
+      "pictureAspectRatio": "1 / 1",
+      "pictureToTextDesktopPx": 42,
+      "pictureToTextPhonePx": 34,
+      "phoneTitle": "clamp(18px, 4.7vw, 22px)",
+      "phoneTitleLineHeight": 1.15,
+      "phoneTitleToSubtitlePx": 8,
+      "phonePriceMarginTopPx": 8,
+      "phoneActionsPaddingTopPx": 20,
+      "phoneButtonWidth": "100%"
+    },
+    "sections": {
+      "featuredDesktopPaddingBlockPx": [
+        80,
+        100
+      ],
+      "featuredPhonePaddingBlockPx": [
+        60,
+        65
+      ],
+      "sectionTitleMarginBottomDesktopPx": 65,
+      "sectionTitleMarginBottomPhonePx": 40,
+      "relatedDesktopPaddingBlockPx": 110,
+      "relatedPhonePaddingBlockPx": 65,
+      "howToPhonePaddingBlockPx": 65,
+      "howToPhoneGapPx": 30
+    },
+    "productPage": {
+      "desktopColumns": "1.12fr 1fr",
+      "desktopGap": "6vw",
+      "desktopPaddingTopPx": 160,
+      "mobileColumns": 1,
+      "phoneGapPx": 30,
+      "phoneStageHeight": "clamp(280px, 88vw, 400px)",
+      "phoneGallery": "thumbnails below stage",
+      "phoneInfoTitlePx": 43,
+      "phoneInfoSubtitlePx": 23,
+      "purchaseGapPx": 15,
+      "purchaseControlHeightPx": 52,
+      "quantityMobileWidthPx": 80,
+      "galleryThumbDesktopPx": [
+        80,
+        100
+      ],
+      "galleryThumbPhonePx": [
+        66,
+        74
+      ],
+      "galleryThumbPhoneGapPx": 12
+    },
+    "fields": {
+      "labelToControlPx": 9,
+      "groupGapPx": 22,
+      "controlMinHeightPx": 50,
+      "controlPaddingPx": [
+        14,
+        16
+      ],
+      "controlRadiusPx": 10,
+      "controlFontPx": 16,
+      "textareaMinHeightPx": 100,
+      "errorInDocumentFlow": true,
+      "fixedTextHeight": false
+    },
+    "contact": {
+      "layout": "centered text then centered form",
+      "desktopTextMaxWidthPx": 1100,
+      "desktopFormWidthPercent": 80,
+      "desktopFormMaxWidthPx": 1100,
+      "desktopFormPadding": "clamp(30px, 4vw, 75px)",
+      "desktopGapPx": 65,
+      "tabletMaxWidthPx": 950,
+      "tabletFormWidthPercent": 95,
+      "phoneFormWidthPercent": 100,
+      "phoneFormPaddingPx": [
+        25,
+        20
+      ],
+      "phoneGapPx": 40,
+      "formRadiusPx": 24,
+      "submitMinWidthDesktopPx": 220,
+      "submitCentered": true
+    },
+    "accountPanel": {
+      "desktopWidthPercent": 60,
+      "desktopMinWidthPx": 720,
+      "desktopMaxWidthPx": 1400,
+      "desktopPadding": "clamp(45px, 3vw, 80px)",
+      "authDesktopWidthPercent": 55,
+      "authDesktopMinWidthPx": 650,
+      "authDesktopMaxWidthPx": 940,
+      "tabletMaxWidthPx": 1000,
+      "tabletWidthPercent": 90,
+      "tabletMinWidthPx": 0,
+      "phoneWidthPercent": 100,
+      "phoneMinWidthPx": 0,
+      "phonePaddingPx": [
+        28,
+        20
+      ],
+      "phoneRadiusPx": 18,
+      "phoneTitleMarginPx": [
+        5,
+        0,
+        32
+      ],
+      "phoneButtonWidth": "100%"
+    },
+    "checkout": {
+      "desktopColumns": "1fr 0.85fr",
+      "desktopGap": "7vw",
+      "mobileColumns": 1,
+      "mobileSummaryOrder": "before fields, in normal flow",
+      "phoneGapPx": 35,
+      "fieldGroupMarginBottomPhonePx": 30,
+      "phoneSummaryPaddingPx": [
+        25,
+        20
+      ]
+    },
+    "footer": {
+      "desktopPadding": "65px var(--gutter) 28px",
+      "desktopMainColumns": 2,
+      "desktopMainGap": "8vw",
+      "desktopNavColumns": 2,
+      "desktopNavGap": "14px 30px",
+      "mobileMainColumns": 2,
+      "mobileMainGapPx": 50,
+      "phoneMainColumns": 1,
+      "phoneMainGapPx": 40,
+      "phonePaddingPx": [
+        45,
+        20,
+        25
+      ],
+      "phoneNavColumns": 2,
+      "phoneNavGap": "16px 20px",
+      "phoneNavTextPx": 14,
+      "phoneNewsletterTitlePx": 29,
+      "phoneBrandMarginBlockPx": [
+        35,
+        25
+      ],
+      "brandWidth": "clamp(240px, 45vw, 660px)",
+      "phoneBottomWrap": true,
+      "fixedHeight": false
+    }
+  }
+}

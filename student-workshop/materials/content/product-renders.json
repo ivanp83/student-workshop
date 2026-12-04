@@ -1,0 +1,56 @@
+{
+  "resolution": 1100,
+  "samples": 48,
+  "padding": 1.12,
+  "products": {
+    "glotok": {
+      "model": "assets/source/scene-pack/product-glotok/models/glotok.glb",
+      "providedRenders": {
+        "glotok": "public/images/products/glotok/previews/960/main.webp",
+        "glotok-detail": "public/images/products/glotok/previews/960/detail.webp"
+      }
+    },
+    "lapy": {
+      "model": "public/models/products/lapy.glb",
+      "sourceModel": "assets/source/models/original/lapy.glb",
+      "rebuild": "node scripts/prepare-packaging-logo.mjs && python scripts/rebuild-lapy-packaging.py --blender /path/to/blender",
+      "providedRenders": {
+        "lapy": "public/images/products/lapy/previews/960/main.webp",
+        "lapy-side": "public/images/products/lapy/previews/960/side.webp",
+        "lapy-top": "public/images/products/lapy/previews/960/top.webp"
+      }
+    },
+    "nyam": {
+      "model": "assets/source/models/original/nyam.glb",
+      "providedRenders": {
+        "nyam": "public/images/products/nyam/previews/960/main.webp",
+        "nyam-side": "public/images/products/nyam/previews/960/side.webp",
+        "nyam-top": "public/images/products/nyam/previews/960/top.webp"
+      }
+    },
+    "pena": {
+      "model": "assets/source/model-import/models/pena.glb",
+      "providedRenders": {
+        "pena-main": "public/images/products/pena/previews/960/main.webp",
+        "pena-side": "public/images/products/pena/previews/960/side.webp",
+        "pena-top": "public/images/products/pena/previews/960/top.webp"
+      }
+    },
+    "pshik": {
+      "model": "assets/source/model-import/models/pshik.glb",
+      "providedRenders": {
+        "pshik-main": "public/images/products/pshik/previews/960/main.webp",
+        "pshik-open": "public/images/products/pshik/previews/960/open.webp",
+        "pshik-top": "public/images/products/pshik/previews/960/top.webp"
+      }
+    },
+    "chisto": {
+      "model": "assets/source/model-import/models/chisto.glb",
+      "providedRenders": {
+        "chisto-main": "public/images/products/chisto/previews/960/main.webp",
+        "chisto-open": "public/images/products/chisto/previews/960/open.webp",
+        "chisto-top": "public/images/products/chisto/previews/960/top.webp"
+      }
+    }
+  }
+}

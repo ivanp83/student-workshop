@@ -1,0 +1,12 @@
+Наш подход
+/pages/our-approach
+
+1. hero с заголовком, вводным текстом и широким изображением
+2. science-industry: оба текста
+3. все science-story из pages.science.sections, чередование сторон
+4. иллюстрация-схема с редактируемыми русскими подписями
+5. science-cta
+6. comparison: обе колонки и все пункты
+7. marquee
+
+На странице также обязательны все общие блоки из COMPLETENESS.json.

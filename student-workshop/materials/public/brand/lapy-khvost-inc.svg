@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 214" fill-rule="evenodd">
+<title>Лапы Хвост Инк.</title><desc>Неоновая вывеска: блочные буквы, пальма и розово-бирюзовые контуры.</desc>
+<defs>
+ <filter id="neon" x="-25%" y="-30%" width="150%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+ <g id="letters"><g transform="translate(78 24) scale(1)"><path transform="translate(0 0)" d="M0 72 15 0H56V72H40V16H28L16 72Z"/><path transform="translate(68 0)" d="M0 72 18 0H42L60 72H44L40 54H20L16 72ZM24 39H36L30 17Z"/><path transform="translate(136 0)" d="M0 0H60V72H44V16H16V72H0Z"/><path transform="translate(204 0)" d="M0 0H16V24H30L42 36V60L30 72H0ZM16 40V56H26V40ZM48 0H64V72H48Z"/></g><g transform="translate(44 99) scale(1)"><path transform="translate(0 0)" d="M0 0H19L30 22 41 0H60L40 35 62 72H43L30 48 17 72H-2L20 35Z"/><path transform="translate(68 0)" d="M0 0H43L56 12V27L48 35 58 44V60L45 72H0ZM16 15V28H36V15ZM16 43V57H39V43Z"/><path transform="translate(136 0)" d="M14 0H46L60 14V58L46 72H14L0 58V14ZM17 17V55H43V17Z"/><path transform="translate(204 0)" d="M14 0H60V17H18V55H60V72H14L0 58V14Z"/><path transform="translate(272 0)" d="M0 0H60V17H39V72H21V17H0Z"/></g></g>
+ <linearGradient id="tube" x2="1" y2="1"><stop stop-color="#69f5ff"/><stop offset="1" stop-color="#ff42ae"/></linearGradient>
+</defs>
+<g transform="translate(10 5) skewX(-5)" stroke-linejoin="round">
+ <path d="M51 83C58 56 60 41 58 23M57 24C39 11 23 14 16 21 32 19 43 23 57 27M57 24C58 8 69 4 82 7 72 11 63 17 59 26M58 25C76 13 92 19 98 32 82 25 72 24 59 28M56 25C40 25 28 35 26 45 38 36 45 31 56 29" fill="none" stroke="#101536" stroke-width="9" stroke-linecap="round"/>
+ <path d="M51 83C58 56 60 41 58 23M57 24C39 11 23 14 16 21 32 19 43 23 57 27M57 24C58 8 69 4 82 7 72 11 63 17 59 26M58 25C76 13 92 19 98 32 82 25 72 24 59 28M56 25C40 25 28 35 26 45 38 36 45 31 56 29" fill="none" stroke="#69f5ff" stroke-width="3" stroke-linecap="round"/>
+ <use xlink:href="#letters" transform="translate(0 6)" fill="#101536" stroke="#101536" stroke-width="22"/>
+ <use xlink:href="#letters" fill="#101536" stroke="#69f5ff" stroke-width="23" opacity=".55" filter="url(#neon)"/>
+ <use xlink:href="#letters" fill="#101536" stroke="#69f5ff" stroke-width="18"/>
+ <use xlink:href="#letters" fill="#101536" stroke="#ff42ae" stroke-width="12"/>
+ <use xlink:href="#letters" fill="#fff8ff" stroke="#101536" stroke-width="7" paint-order="stroke"/>
+ <path d="M48 185H264" stroke="#101536" stroke-width="9" stroke-linecap="round"/>
+ <path d="M48 183H264" stroke="url(#tube)" stroke-width="3" stroke-linecap="round"/>
+ <g transform="translate(284 172) rotate(-5)"><rect x="-7" y="-5" width="101" height="34" rx="8" fill="#101536" stroke="#ff42ae" stroke-width="2"/><g fill="#ff42ae"><g transform="translate(0 0) scale(0.32)"><path transform="translate(0 0)" d="M0 0H17V42L42 0H60V72H43V30L18 72H0Z"/><path transform="translate(68 0)" d="M0 0H17V27H43V0H60V72H43V44H17V72H0Z"/><path transform="translate(136 0)" d="M0 0H17V28H25L42 0H61L38 35 62 72H42L25 44H17V72H0Z"/><path transform="translate(204 0)" d="M24 54H42V72H24Z"/></g></g></g>
+</g></svg>

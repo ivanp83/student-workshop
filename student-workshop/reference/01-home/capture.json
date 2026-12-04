@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "source": "Complete local main store build",
+  "accountData": "Synthetic fixtures only",
+  "captures": {
+    "desktop": {
+      "file": "desktop-full.jpg",
+      "rasterPixels": [
+        1424,
+        7709
+      ],
+      "viewportCssPixels": [
+        1440,
+        900
+      ],
+      "profile": "Responsive desktop",
+      "captureMethod": "Chrome Capture full size screenshot",
+      "sourcePngSha256": "de37ed836ab2a1f545d6d109d685e903b34f80b5dff36bb9d6681cc2ad9b019c",
+      "resized": false,
+      "review": "visually reviewed: full page, images loaded, footer visible, no capture overlays",
+      "note": "16 CSS px occupied by browser scrollbar; captured document width 1424 px."
+    },
+    "mobile": {
+      "file": "mobile-full.jpg",
+      "rasterPixels": [
+        492,
+        9099
+      ],
+      "viewportCssPixels": [
+        393,
+        852
+      ],
+      "profile": "iPhone 16",
+      "captureMethod": "GoFullPage stitched capture",
+      "sourcePngSha256": "7ad3dba0aa8f61e88a7118bdb57ff1c00c6ef6e1c2b3de0edabb4a1d464ab538",
+      "resized": false,
+      "review": "visually reviewed: full page, loaded images, complete footer, no capture overlays; dedicated portrait hero with both dog faces visible",
+      "prefersReducedMotion": "reduce",
+      "browserPreviewZoomPercent": 100,
+      "note": "Complete stitched capture at 393 CSS px; output scale about 1.25. Native DPR 3 capture exceeded Chrome height limit and is not the reference."
+    }
+  }
+}

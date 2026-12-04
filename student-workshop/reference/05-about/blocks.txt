@@ -1,0 +1,10 @@
+О нас
+/pages/about-us
+
+1. hero и editorial-banner
+2. about-story и сердце
+3. team-section: все семь собственных аватаров, имена и роли, интерактивный выбор
+4. giving-bark: изображение, текст и CTA
+5. marquee
+
+На странице также обязательны все общие блоки из COMPLETENESS.json.
